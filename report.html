@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Teleparty Assignment Report</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f4f4f4;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+        }
+
+        .report {
+            background: white;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        th {
+            background: #2c3e50;
+            color: white;
+            padding: 10px 14px;
+            text-align: left;
+        }
+
+        td {
+            padding: 9px 14px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover td {
+            background: #f0f4f8;
+        }
+
+        .no-results {
+            color: #999;
+            font-style: italic;
+        }
+
+        .row-count {
+            color: #888;
+            font-size: 0.85em;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Teleparty Assignment Report</h1>
+    
+    <div class='report'>
+        <h2>Report 1A  Shows with rating ≤ 6</h2>
+        
+    <table>
+        <thead><tr><th>code</th><th>title</th><th>rating</th><th>rank</th></tr></thead>
+        <tbody><tr><td>tt0158417</td><td>Mahabharat</td><td>8.8</td><td>44</td></tr><tr><td>tt2092588</td><td>Frozen Planet</td><td>8.8</td><td>33</td></tr></tbody>
+    </table>
+    <p class='row-count'>2 row(s)</p>
+    
+    </div>
+    
+    <div class='report'>
+        <h2>Report 1B  Low-rated shows with more than 1 season</h2>
+        <p class="no-results">No results found.</p>
+    </div>
+    
+    <div class='report'>
+        <h2>Report 2  Show(s) with the highest rating count and lowest rank</h2>
+        <p class="no-results">No results found.</p>
+    </div>
+    
+    <div class='report'>
+        <h2>Report 3  Show(s) with the lowest rating count and highest rank</h2>
+        <p class="no-results">No results found.</p>
+    </div>
+    
+</body>
+</html>
